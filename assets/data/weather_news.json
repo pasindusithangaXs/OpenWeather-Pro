@@ -1,0 +1,43 @@
+[
+  {
+    "id": "1",
+    "title": "Extreme Weather Events on the Rise",
+    "description": "Scientists report an increase in extreme weather patterns globally, with record-breaking temperatures and unusual precipitation.",
+    "date": "2024-11-28",
+    "image": "https://example.com/image1.jpg",
+    "source": "Weather News"
+  },
+  {
+    "id": "2",
+    "title": "New Climate Models Predict Warmer Winters",
+    "description": "Latest climate models suggest that winter temperatures will continue to rise over the next decade.",
+    "date": "2024-11-27",
+    "image": "https://example.com/image2.jpg",
+    "source": "Climate Today"
+  },
+  {
+    "id": "3",
+    "title": "Hurricane Season Breaks Records",
+    "description": "This year's hurricane season has been one of the most active on record, with multiple major storms.",
+    "date": "2024-11-26",
+    "image": "https://example.com/image3.jpg",
+    "source": "Storm Watch"
+  },
+  {
+    "id": "4",
+    "title": "Air Quality Improvements in Major Cities",
+    "description": "Several major cities report significant improvements in air quality following new environmental policies.",
+    "date": "2024-11-25",
+    "image": "https://example.com/image4.jpg",
+    "source": "Environmental News"
+  },
+  {
+    "id": "5",
+    "title": "Solar Activity Affects Weather Patterns",
+    "description": "Recent solar activity has been linked to changes in global weather patterns and atmospheric conditions.",
+    "date": "2024-11-24",
+    "image": "https://example.com/image5.jpg",
+    "source": "Space Weather"
+  }
+]
+
